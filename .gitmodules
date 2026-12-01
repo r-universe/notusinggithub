@@ -5,3 +5,7 @@
 [submodule "wan27"]
 	path = wan27
 	url = https://github.com/NotUsingGithub/wan27-r
+[submodule "wan30"]
+	path = wan30
+	url = https://github.com/NotUsingGithub/wan30-mcp
+	subdir = packages/r
